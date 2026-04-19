@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://spototechlabs.com
+
+# Sitemaps
+Sitemap: https://spototechlabs.com/sitemap.xml

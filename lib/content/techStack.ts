@@ -1,0 +1,18 @@
+export const TECH_STACK = [
+  { name: "Next.js", category: "frontend" },
+  { name: "React Native", category: "mobile" },
+  { name: "TypeScript", category: "language" },
+  { name: "Sanity", category: "cms" },
+  { name: "Vercel", category: "deployment" },
+  { name: "AWS", category: "cloud" },
+  { name: "HubSpot", category: "crm" },
+  { name: "Klaviyo", category: "growth" },
+  { name: "Stripe", category: "payments" },
+  { name: "Razorpay", category: "payments" },
+  { name: "Twilio", category: "communication" },
+  { name: "Figma", category: "design" },
+  { name: "Cloudinary", category: "media" },
+  { name: "GA4", category: "analytics" },
+  { name: "Hotjar", category: "analytics" },
+  { name: "Slack", category: "ops" },
+] as const;

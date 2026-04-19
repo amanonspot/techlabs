@@ -1,0 +1,24 @@
+.marquee {
+  border-block: 1px solid var(--border);
+  background: var(--bg-surface);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.track {
+  display: inline-flex;
+  min-width: 200%;
+  animation: marquee var(--duration, 30s) linear infinite;
+}
+
+.track:hover {
+  animation-play-state: paused;
+}
+
+.item {
+  display: inline-flex;
+  gap: 12px;
+  padding: 14px 24px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}

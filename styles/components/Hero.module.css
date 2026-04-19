@@ -1,0 +1,59 @@
+.hero {
+  min-height: 100dvh;
+  position: relative;
+  display: grid;
+  align-items: center;
+  overflow: hidden;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(91, 79, 255, 0.32), transparent 40%),
+    radial-gradient(circle at 80% 0%, rgba(14, 165, 233, 0.18), transparent 42%),
+    linear-gradient(135deg, #0f1117, #141827 55%, #111320);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding: 120px 0 72px;
+}
+
+.badge {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--accent-glow);
+  border: 1px solid var(--border);
+  color: var(--accent-light);
+  margin-bottom: 20px;
+}
+
+.h1 {
+  font-size: clamp(2.1rem, 7vw, 5.2rem);
+  line-height: 1.02;
+  max-width: 14ch;
+  margin: 0;
+}
+
+.sub {
+  color: var(--text-secondary);
+  font-size: clamp(1rem, 2vw, 1.18rem);
+  margin-top: 16px;
+  max-width: 62ch;
+}
+
+.ctaRow {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.scroll {
+  margin-top: 42px;
+  display: inline-flex;
+  animation: bounce 1.8s ease-in-out infinite;
+  color: var(--text-muted);
+}
